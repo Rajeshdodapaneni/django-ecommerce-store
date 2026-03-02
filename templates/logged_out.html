@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logged out</title>
+    <style>
+        .all{
+            margin: auto;
+            justify-content: center;
+            text-align: center;
+            align-items: center;
+            margin-top: 10%;
+        }
+       
+    </style>
+</head>
+<body>
+    {% extends 'theme.html'%}
+    {% block main %}
+    <div class="all">
+        <h2>You have logged out successfully!</h2>
+        <h2>Click Here to Login</h2>
+        <a href="{% url 'login' %}"><button>Login Again</button></a>
+    </div>
+   
+
+    
+
+    {% endblock %}
+</body>
+</html>
